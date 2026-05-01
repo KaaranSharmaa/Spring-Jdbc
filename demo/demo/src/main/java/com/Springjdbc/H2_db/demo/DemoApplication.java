@@ -1,5 +1,8 @@
 package com.Springjdbc.H2_db.demo;
 
+import java.security.Provider;
+import java.util.List;
+
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.ApplicationContext;
@@ -14,8 +17,11 @@ public class DemoApplication {
 		S.setMarks(10);
 		S.setName("Karan");
 		S.setId(90);
+		
 
 		Addstudents A = context.getBean(Addstudents.class);
+		List<student> Students = A.getStudents();
+		System.out.println(Students);
 
 	}
     
